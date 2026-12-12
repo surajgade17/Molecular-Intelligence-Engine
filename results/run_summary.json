@@ -1,0 +1,23 @@
+{
+  "project": "DRUGIVA Molecular Intelligence Engine",
+  "input_file": "DRUGIVA_Project_01_Molecule_Dataset_200plus.csv",
+  "rdkit_version": "2026.09.3",
+  "rows_loaded": 201,
+  "valid_structures": 201,
+  "invalid_structures": 0,
+  "validity_rate_percent": 100.0,
+  "unique_canonical_smiles": 201,
+  "molecules_meeting_all_four_ro5_criteria": 199,
+  "descriptor_medians": {
+    "MW": 139.129,
+    "Exact_Mass": 139.043,
+    "LogP": 1.867,
+    "TPSA": 20.23,
+    "HBD": 1.0,
+    "HBA": 1.0,
+    "Rotatable_Bonds": 1.0,
+    "Aromatic_Rings": 1.0,
+    "Heavy_Atoms": 10.0,
+    "Fraction_CSP3": 0.222
+  }
+}
